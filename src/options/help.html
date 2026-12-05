@@ -1,0 +1,251 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>User guide / Інструкція · Bilingual Listening</title>
+<style>
+:root{font:16px/1.55 system-ui,sans-serif;color-scheme:light dark}body{max-width:1500px;margin:40px auto;padding:0 20px}header{font-size:clamp(19px,2vw,24px);color:#24854e;font-weight:700}h1{font-size:26px;margin:6px 0 16px}h2{font-size:20px;margin:28px 0 8px}h3{font-size:17px;margin:18px 0 6px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #8886;padding:6px 8px;text-align:left;vertical-align:top}th{background:#8881}code{background:#8882;padding:0 4px;border-radius:4px}nav a{margin-right:12px}li{margin:3px 0}
+@media (prefers-color-scheme:dark){header{color:#5fd08f}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;border-top:1px solid #8884;padding-top:4px}.pair>div{min-width:0}@media (max-width:900px){.pair{grid-template-columns:1fr}.pair>div[lang=uk]{border-top:1px dashed #8884;margin-top:12px}}
+</style>
+<header>Bilingual Listening</header>
+<h1>User guide / Інструкція користувача</h1>
+<nav><a href="options.html">← Settings / Налаштування</a></nav>
+
+<section class="pair"><div lang="en">
+<h2>What the extension does</h2>
+<p>Bilingual Listening plays two audio tracks of the same YouTube video at once: one in the left earphone, the other in the right. For example, English on the left and Ukrainian on the right.</p>
+<ul>
+<li>A language for each channel and a separate volume for each channel.</li>
+<li>Bilingual subtitles: two lines under the video.</li>
+<li>Recording a stereo MP3 together with an SRT subtitle file.</li>
+<li>Language profiles with their own lists of preferred languages.</li>
+</ul>
+<p>Works in desktop Google Chrome 116 or newer and Firefox 149 or newer on Windows, macOS and Linux, and in Firefox for Android 149 or newer. Sound is processed locally in the browser; nothing else needs to be installed.</p>
+</div><div lang="uk">
+<h2>Що вміє розширення</h2>
+<p>Bilingual Listening грає дві аудіодоріжки одного відео YouTube одночасно: одну в лівому навушнику, другу в правому. Наприклад, англійську ліворуч і українську праворуч.</p>
+<ul>
+<li>Вибір мови для кожного каналу та окрема гучність каналів.</li>
+<li>Двомовні субтитри: два рядки під відео.</li>
+<li>Запис стерео-MP3 разом із файлом субтитрів SRT.</li>
+<li>Мовні профілі з власними списками пріоритетних мов.</li>
+</ul>
+<p>Працює в настільних Google Chrome 116 і Firefox 149 або новіших у Windows, macOS і Linux, а також у Firefox для Android 149 або новішому. Звук обробляється локально в браузері, нічого додатково встановлювати не треба.</p>
+</div></section>
+<section class="pair"><div lang="en">
+<h2>Installing and updating</h2>
+<p>The extension is installed from a zip archive as an unpacked extension.</p>
+<ol>
+<li>Unpack the archive <code>dual-listening-X-chrome.zip</code> into a folder of its own.</li>
+<li>Open the page <code>chrome://extensions</code> in Chrome.</li>
+<li>Turn on <b>Developer mode</b> in the top right corner.</li>
+<li>Click <b>Load unpacked</b> and select the unpacked folder.</li>
+<li>Reload open YouTube pages.</li>
+</ol>
+<p>To update the extension to a new version:</p>
+<ol>
+<li>Unpack the new archive and replace the old folder with it (or select the new folder instead of the old one).</li>
+<li>On the extension card in <code>chrome://extensions</code>, click <b>Reload</b> (the round arrow).</li>
+<li>Reload YouTube pages.</li>
+</ol>
+<p>Settings are kept between versions because the extension ID does not change. Do not delete the extension folder while the extension is installed: Chrome loads it from that folder.</p>
+<p><b>Firefox:</b> install <code>dual-listening-X-firefox.zip</code> from addons.mozilla.org when it is published there. To try it before that, open <code>about:debugging#/runtime/this-firefox</code>, click <b>Load Temporary Add-on</b> and select the zip; such an add-on is removed when Firefox closes. In Firefox, MP3 and SRT files are saved to the Downloads folder.</p>
+<p><b>Android:</b> Chrome for Android does not run extensions. Install Firefox for Android 149 or newer and add the extension from addons.mozilla.org (menu ⋮ → <b>Extensions</b>) or from a signed <code>.xpi</code> file (<b>Settings → About Firefox</b>, tap the logo 5 times, then <b>Install extension from file</b>). Open videos on <code>m.youtube.com</code> in Firefox, not in the YouTube app. The panel appears under the player; settings are in menu ⋮ → <b>Extensions</b> → Bilingual Listening → <b>Settings</b>. MP3 and SRT files are saved to Downloads.</p>
+</div><div lang="uk">
+<h2>Встановлення та оновлення</h2>
+<p>Розширення ставиться з архіву zip як розпаковане.</p>
+<ol>
+<li>Розпакуйте архів <code>dual-listening-X-chrome.zip</code> в окрему папку.</li>
+<li>Відкрийте в Chrome сторінку <code>chrome://extensions</code>.</li>
+<li>Увімкніть <b>Режим розробника</b> у правому верхньому куті.</li>
+<li>Натисніть <b>Завантажити розпаковане розширення</b> й виберіть розпаковану папку.</li>
+<li>Оновіть відкриті сторінки YouTube.</li>
+</ol>
+<p>Щоб оновити розширення до нової версії:</p>
+<ol>
+<li>Розпакуйте новий архів і замініть ним стару папку (або виберіть нову папку замість старої).</li>
+<li>На картці розширення в <code>chrome://extensions</code> натисніть <b>Перезавантажити</b> (кругла стрілка).</li>
+<li>Оновіть сторінки YouTube.</li>
+</ol>
+<p>Налаштування зберігаються між версіями, бо ідентифікатор розширення не змінюється. Не видаляйте папку розширення, поки воно встановлене: Chrome завантажує його саме з неї.</p>
+<p><b>Firefox:</b> встановіть <code>dual-listening-X-firefox.zip</code> з addons.mozilla.org, коли розширення там з’явиться. Щоб спробувати раніше, відкрийте <code>about:debugging#/runtime/this-firefox</code>, натисніть <b>Тимчасово завантажити додаток</b> і виберіть zip; такий додаток зникне після закриття Firefox. У Firefox файли MP3 і SRT зберігаються в папку «Завантаження».</p>
+<p><b>Android:</b> Chrome для Android не підтримує розширень. Встановіть Firefox для Android 149 або новіший і додайте розширення з addons.mozilla.org (меню ⋮ → <b>Розширення</b>) або з підписаного файлу <code>.xpi</code> (<b>Налаштування → Про Firefox</b>, 5 разів торкнутися логотипа, потім <b>Встановити розширення з файлу</b>). Відкривайте відео на сайті <code>m.youtube.com</code> у Firefox, а не в застосунку YouTube. Панель з’являється під програвачем; налаштування — меню ⋮ → <b>Розширення</b> → Bilingual Listening → <b>Налаштування</b>. Файли MP3 і SRT зберігаються в «Завантаження».</p>
+</div></section>
+<section class="pair"><div lang="en">
+<h2>The panel on YouTube</h2>
+<p>The panel appears under the player on a video page. It works fully when the video has several audio tracks.</p>
+<p>When collapsed, the panel shows the <b>Bilingual Listening</b> button, master volume, playback speed and the <b>1x</b> button. Clicking <b>Bilingual Listening</b> expands the panel and starts stereo. Clicking it again collapses the panel and turns stereo off.</p>
+<table>
+<tr><th>Control</th><th>What it does</th></tr>
+<tr><td>Left / right channel language list</td><td>Chooses the audio track for each ear. All tracks YouTube provides for the video are available.</td></tr>
+<tr><td>Volume slider under each list</td><td>Volume of that channel.</td></tr>
+<tr><td>Ed</td><td>Switches priority mode for this channel on the current video: the first available language from your list is used.</td></tr>
+<tr><td>Enable / Disable stereo</td><td>Starts or stops playing the two tracks together.</td></tr>
+<tr><td>Swap channels</td><td>The left track goes to the right ear and vice versa.</td></tr>
+<tr><td>Mute / Unmute</td><td>Mutes both channels.</td></tr>
+<tr><td>Master volume and speed</td><td>Volume and speed of both tracks together; <b>1x</b> restores normal speed.</td></tr>
+<tr><td>Show second player</td><td>Shows the helper player under the panel, for example when it is playing an ad.</td></tr>
+<tr><td>MP3 with subtitles</td><td>Records sound and subtitles (see the MP3 section).</td></tr>
+</table>
+<p>Stereo turns on automatically if <b>Enable stereo automatically</b> is checked in the settings (it is by default). If the embedded player does not provide the second track, the extension tries other sources in the same tab. Compatibility depends on what YouTube provides for the particular video.</p>
+</div><div lang="uk">
+<h2>Панель на YouTube</h2>
+<p>Панель з'являється під програвачем на сторінці відео. Повністю вона працює, коли відео має кілька аудіодоріжок.</p>
+<p>У згорнутому вигляді на панелі є кнопка <b>Bilingual Listening</b>, загальна гучність, швидкість відтворення і кнопка <b>1x</b>. Натискання на <b>Bilingual Listening</b> розгортає панель і запускає стерео. Повторне натискання згортає панель і вимикає стерео.</p>
+<table>
+<tr><th>Елемент</th><th>Що робить</th></tr>
+<tr><td>Список мови лівого / правого каналу</td><td>Вибирає аудіодоріжку для кожного вуха. Доступні всі доріжки, які YouTube надає для відео.</td></tr>
+<tr><td>Повзунок гучності під кожним списком</td><td>Гучність окремого каналу.</td></tr>
+<tr><td>Ed</td><td>Перемикає режим пріоритетів для цього каналу на поточному відео: береться перша доступна мова з вашого списку.</td></tr>
+<tr><td>Увімкнути / Вимкнути стерео</td><td>Запускає або зупиняє одночасне відтворення двох доріжок.</td></tr>
+<tr><td>Поміняти канали місцями</td><td>Ліва доріжка йде в праве вухо, і навпаки.</td></tr>
+<tr><td>Вимкнути / Увімкнути звук</td><td>Вимикає звук обох каналів.</td></tr>
+<tr><td>Загальна гучність і швидкість</td><td>Гучність і швидкість обох доріжок разом; <b>1x</b> повертає звичайну швидкість.</td></tr>
+<tr><td>Показати другий програвач</td><td>Показує допоміжний програвач під панеллю, наприклад якщо в ньому йде реклама.</td></tr>
+<tr><td>MP3 із субтитрами</td><td>Запис звуку й субтитрів (див. розділ про MP3).</td></tr>
+</table>
+<p>Стерео вмикається автоматично, якщо в налаштуваннях позначено <b>Автоматично вмикати стерео</b> (так за замовчуванням). Якщо вбудований програвач не надає другої доріжки, розширення пробує інші джерела в цій самій вкладці. Сумісність залежить від того, що YouTube надає для конкретного відео.</p>
+</div></section>
+<section class="pair"><div lang="en">
+<h2>Subtitles</h2>
+<p>Under the video the panel shows two subtitle lines: the first in the left channel's language, the second in the right channel's language.</p>
+<ul>
+<li><b>Bilingual subtitles</b> shows or hides these two lines.</li>
+<li><b>Enable subtitles</b> shows subtitles over the video itself. Their language is chosen in YouTube's settings.</li>
+<li>The button named after the hint language (for example, <b>Ukrainian subtitles</b>) puts subtitles in that language on the second line. If there is no such audio track, YouTube provides subtitles or their automatic translation.</li>
+</ul>
+<p>If YouTube has no subtitles in the needed language, the line shows a message saying so.</p>
+</div><div lang="uk">
+<h2>Субтитри</h2>
+<p>Під відео панель показує два рядки субтитрів: перший мовою лівого каналу, другий мовою правого.</p>
+<ul>
+<li><b>Двомовні субтитри</b> показує або ховає ці два рядки.</li>
+<li><b>Увімкнути субтитри</b> показує субтитри поверх самого відео. Їхню мову вибирають у налаштуваннях YouTube.</li>
+<li>Кнопка з назвою мови підказки (наприклад, <b>Українські субтитри</b>) ставить у другий рядок субтитри цією мовою. Якщо такого озвучення немає, YouTube надає субтитри або їхній автоматичний переклад.</li>
+</ul>
+<p>Якщо YouTube не має субтитрів потрібною мовою, у рядку з'явиться відповідне повідомлення.</p>
+</div></section>
+<section class="pair"><div lang="en">
+<h2>Settings page</h2>
+<p>Open the settings with the Bilingual Listening icon on the Chrome toolbar or via <b>Details → Extension options</b> on the extension card in <code>chrome://extensions</code>. Changes are saved automatically.</p>
+<h3>General switches</h3>
+<ul>
+<li><b>Open the panel expanded</b>: the panel under the video is open right away.</li>
+<li><b>Enable stereo automatically</b>: stereo starts by itself as soon as the video has two tracks.</li>
+<li><b>Hint-language subtitles in the second row by default</b>: the second subtitle line shows the hint language right away.</li>
+</ul>
+<h3>Language profile</h3>
+<p>The profile sets the interface language and the initial language lists. Choosing a profile takes two steps.</p>
+<ol>
+<li>In the first list, choose a language, for example <b>Deutsch / German · de</b>. The first item, in green, is <b>Auto</b>: the profile then follows Chrome's language.</li>
+<li>A list of that language's localizations appears below, for example <b>Österreichisches Deutsch · de-AT</b>. If the language has only one localization, this list is not shown.</li>
+</ol>
+<p>The list to the right of the filter icon contains only "Auto" and the languages from your lists. It is a quick choice without scrolling through hundreds of languages. Each item shows the name in the interface language, the English name, the language's own name and the code at the end.</p>
+<p>Each profile has its own language lists and Ed modes. When you switch to another profile and back, your earlier lists are still there.</p>
+<h3>First and second language</h3>
+<ul>
+<li><b>First language · learning</b> (left channel). Normal mode uses the video's original track.</li>
+<li><b>Second language · hints</b> (right channel). Normal mode uses the language from the <b>Normal mode · language</b> field.</li>
+</ul>
+<p>Each channel has a priority list. Add languages by name or code with the <b>Add</b> button, reorder them by dragging or with the arrows, remove them with the cross. If <b>Ed by default</b> is checked, each video uses the first language from the list that the video has. If nothing matches, normal mode applies.</p>
+</div><div lang="uk">
+<h2>Сторінка налаштувань</h2>
+<p>Налаштування відкриваються значком Bilingual Listening на панелі Chrome або кнопкою <b>Параметри</b> на картці розширення в <code>chrome://extensions</code>. Зміни зберігаються автоматично.</p>
+<h3>Загальні перемикачі</h3>
+<ul>
+<li><b>Відкривати панель розгорнутою</b>: панель під відео одразу відкрита.</li>
+<li><b>Автоматично вмикати стерео</b>: стерео запускається саме, щойно відео має дві доріжки.</li>
+<li><b>Субтитри мовою підказки у другому рядку за замовчуванням</b>: другий рядок субтитрів одразу показує мову підказки.</li>
+</ul>
+<h3>Мовний профіль</h3>
+<p>Профіль визначає мову інтерфейсу та початкові списки мов. Вибір профілю складається з двох кроків.</p>
+<ol>
+<li>У першому списку оберіть мову, наприклад <b>Deutsch / German · de</b>. Першим пунктом, зеленим, стоїть <b>Авто</b>: тоді профіль береться з мови Chrome.</li>
+<li>Під ним з'явиться список локалізацій цієї мови, наприклад <b>Österreichisches Deutsch · de-AT</b>. Якщо в мови лише одна локалізація, цей список не показується.</li>
+</ol>
+<p>Список праворуч від значка фільтра містить лише «Авто» та мови з ваших списків. Це швидкий вибір без прокручування сотень мов. Кожен пункт показує назву мовою інтерфейсу, англійську назву, самоназву мови та код наприкінці.</p>
+<p>Кожен профіль має власні списки мов і режими Ed. Перемкнувшись на інший профіль і назад, ви отримаєте свої попередні списки.</p>
+<h3>Перша й друга мова</h3>
+<ul>
+<li><b>Перша мова · для вивчення</b> (лівий канал). Звичайний режим бере оригінальну доріжку відео.</li>
+<li><b>Друга мова · підказка</b> (правий канал). Звичайний режим бере мову з поля <b>Звичайний режим · мова</b>.</li>
+</ul>
+<p>Кожен канал має список пріоритетів. Додавайте мови назвою або кодом і кнопкою <b>Додати</b>, змінюйте порядок перетягуванням або стрілками, видаляйте хрестиком. Якщо позначено <b>Ed за замовчуванням</b>, на кожному відео береться перша мова зі списку, яка є у відео. Якщо збігів немає, діє звичайний режим.</p>
+</div></section>
+<section class="pair"><div lang="en">
+<h2>Separate settings for each tab</h2>
+<p>Each open YouTube tab lives on its own: actions on one page do not change the others.</p>
+<ul>
+<li>Collapsing and expanding the panel, the Ed buttons, and the choice of tracks and subtitles affect only the current tab.</li>
+<li>Changes on the settings page apply to new or reloaded tabs. Tabs that are already open stay as they were: reload the page to apply the changes there.</li>
+</ul>
+</div><div lang="uk">
+<h2>Окремі налаштування для кожної вкладки</h2>
+<p>Кожна відкрита вкладка YouTube живе своїм життям: дії на одній сторінці не змінюють інших.</p>
+<ul>
+<li>Згортання й розгортання панелі, кнопки Ed, вибір доріжок і субтитрів діють лише в поточній вкладці.</li>
+<li>Зміни на сторінці налаштувань застосовуються до нових або перезавантажених вкладок. Уже відкриті вкладки лишаються як були: щоб застосувати зміни там, оновіть сторінку.</li>
+</ul>
+</div></section>
+<section class="pair"><div lang="en">
+<h2>Recording an MP3 with subtitles</h2>
+<p>The extension records a stereo MP3 right in the browser and saves an SRT subtitle file with the same name next to it.</p>
+<ol>
+<li>Turn on stereo and choose the tracks, the volume and, if needed, swap the channels. The recording captures the sound exactly as you hear it.</li>
+<li>Seek to where you want to start and click <b>MP3 with subtitles</b>. The button changes to <b>Save MP3</b>, and the recording time appears below it.</li>
+<li>Click <b>Save MP3</b> when you want to finish. Recording also stops by itself when the video ends.</li>
+<li>One folder picker opens. Chrome remembers the folder you chose last time.</li>
+<li>The first time you save into a folder, Chrome may ask for permission to edit files in it. This is a Chrome security requirement.</li>
+<li>If the folder already has files with this name, the extension asks once whether to overwrite them. If you answer "no", both new files get the same number, for example "Title [id] (1).mp3" and "Title [id] (1).srt".</li>
+<li>The panel shows which files were saved.</li>
+</ol>
+<p>If recording stopped by itself, the button stays <b>Save MP3</b> until you click it and choose a folder. If you close the folder picker, the recording is not lost: you can click the button again.</p>
+<p>What goes into the files:</p>
+<ul>
+<li><b>MP3</b>: the sound of both channels, the video title and author, and the subtitles as synchronized text.</li>
+<li><b>SRT</b>: each entry holds a sentence in the first language together with its translation in the second. The extension matches sentences by order, length, numbers and time.</li>
+</ul>
+<p>You can record at any speed, with pauses and seeking: subtitle times are recalculated to match the recorded sound. If YouTube does not provide subtitle files, the SRT gets the text the panel showed during recording.</p>
+</div><div lang="uk">
+<h2>Запис MP3 із субтитрами</h2>
+<p>Розширення записує стерео-MP3 прямо в браузері й зберігає поруч файл субтитрів SRT з тією самою назвою.</p>
+<ol>
+<li>Увімкніть стерео й виберіть доріжки, гучність і, за потреби, поміняйте канали місцями. Запис бере звук саме так, як ви його чуєте.</li>
+<li>Перемотайте відео туди, звідки хочете почати, і натисніть <b>MP3 із субтитрами</b>. Кнопка зміниться на <b>Зберегти MP3</b>, а під нею з'явиться час запису.</li>
+<li>Натисніть <b>Зберегти MP3</b>, коли захочете закінчити. Запис зупиниться й сам, коли відео закінчиться.</li>
+<li>Відкриється одне вікно вибору папки. Chrome пам'ятає папку, яку ви вибрали минулого разу.</li>
+<li>Під час першого збереження в папку Chrome може спитати дозвіл на зміну файлів у ній. Це вимога безпеки Chrome.</li>
+<li>Якщо в папці вже є файли з такою назвою, розширення один раз питає, чи перезаписати їх. Якщо відповісти «ні», обидва нові файли отримають однаковий номер, наприклад «Назва [id] (1).mp3» і «Назва [id] (1).srt».</li>
+<li>Панель покаже, які саме файли збережено.</li>
+</ol>
+<p>Якщо запис зупинився сам, кнопка лишається <b>Зберегти MP3</b>, доки ви не натиснете її й не виберете папку. Якщо закрити вікно вибору папки, запис не губиться: можна натиснути кнопку ще раз.</p>
+<p>Що потрапляє у файли:</p>
+<ul>
+<li><b>MP3</b>: звук обох каналів, назва й автор відео, а також субтитри у вигляді синхронізованого тексту.</li>
+<li><b>SRT</b>: у кожному записі речення першої мови разом із його перекладом другою мовою. Розширення зіставляє речення за порядком, довжиною, числами й часом.</li>
+</ul>
+<p>Записувати можна на будь-якій швидкості, з паузами й перемотуванням: час субтитрів перераховується під записаний звук. Якщо YouTube не віддає файли субтитрів, у SRT потрапляє текст, який панель показувала під час запису.</p>
+</div></section>
+<section class="pair"><div lang="en">
+<h2>If something does not work</h2>
+<table>
+<tr><th>Situation</th><th>What to do</th></tr>
+<tr><td>The panel does not appear</td><td>Reload the YouTube page. After updating the extension, pages need to be reloaded.</td></tr>
+<tr><td>Stereo does not start because there is only one track</td><td>A pair can be chosen only when YouTube provides several audio tracks for the video.</td></tr>
+<tr><td>"Wait for the ad to finish"</td><td>Wait for the ad to end, or click <b>Show second player</b> and skip the ad there.</td></tr>
+<tr><td>"Chrome is waiting for interaction"</td><td>Click anywhere on the page: Chrome does not allow sound to start without a user action.</td></tr>
+<tr><td>No subtitles in the SRT or on the second line</td><td>YouTube did not provide subtitles in this language. Choose another language or turn on automatic translation in YouTube.</td></tr>
+<tr><td>Changes from the settings are not visible in an open tab</td><td>This is by design: each tab has its own settings. Reload the page.</td></tr>
+<tr><td>No folder picker appears when saving</td><td>Click <b>Save MP3</b> again: the picker opens only after a button click.</td></tr>
+</table>
+</div><div lang="uk">
+<h2>Якщо щось не працює</h2>
+<table>
+<tr><th>Ситуація</th><th>Що зробити</th></tr>
+<tr><td>Панель не з'являється</td><td>Оновіть сторінку YouTube. Після оновлення розширення сторінки треба перезавантажити.</td></tr>
+<tr><td>Стерео не вмикається, бо доріжка одна</td><td>Вибрати пару можна лише тоді, коли YouTube дає для відео кілька аудіодоріжок.</td></tr>
+<tr><td>«Дочекайтеся завершення реклами»</td><td>Зачекайте кінця реклами або натисніть <b>Показати другий програвач</b> і пропустіть рекламу там.</td></tr>
+<tr><td>«Chrome очікує взаємодії»</td><td>Клацніть будь-де на сторінці: Chrome не дозволяє вмикати звук без дії користувача.</td></tr>
+<tr><td>Немає субтитрів у SRT або в другому рядку</td><td>YouTube не надав субтитрів цією мовою. Виберіть іншу мову або увімкніть автоматичний переклад у YouTube.</td></tr>
+<tr><td>Зміни з налаштувань не видно у відкритій вкладці</td><td>Так задумано: кожна вкладка має свої налаштування. Перезавантажте сторінку.</td></tr>
+<tr><td>Під час збереження немає вікна вибору папки</td><td>Натисніть <b>Зберегти MP3</b> ще раз: вікно відкривається лише після натискання кнопки.</td></tr>
+</table>
+</div></section>
+</html>

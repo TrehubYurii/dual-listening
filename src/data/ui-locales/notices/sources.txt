@@ -1,0 +1,171 @@
+Community terminology and language names
+
+Unicode Common Locale Data Repository (CLDR), Unicode, Inc. Language names extracted from common/main. See unicode.txt and https://github.com/unicode-org/cldr.
+
+Wikidata contributors, CC0. Language and software terms from Q1860, Q9135, Q204028 and Q482980. https://www.wikidata.org/
+
+PanLex Swadesh Corpus, Jonathan Pool (editor), January 2017, CC0 1.0 Universal. Direction labels. https://dev.panlex.org/panlex-swadesh-corpus/
+
+English Wiktionary contributors. Selected words from the English, left and author entries. CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/
+Sources and revision histories: https://en.wiktionary.org/wiki/English · https://en.wiktionary.org/wiki/left · https://en.wiktionary.org/wiki/author
+
+MediaWiki community interface translations, GPL-2.0-or-later (mediawiki-gpl-2.txt). OOUI community interface translations, MIT (ooui.txt). Selected labels extracted from the following language catalogs. Credits follow each upstream catalog.
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/ann.json
+Katelem
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/arn.json
+Angel sm, Clerc, Cuatro Remos, DannyS712, Fiestoforo, Kaniw, Lin linao, Manke ruLpa, Ndołkah, Poquil, Remember the dot, 아라
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/arn.json
+Manke ruLpa
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/bgc.json
+Bgo eiu, भारत्पराक्रमि
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/bgn.json
+Baloch Afghanistan, Dalba, DannyS712, Fitoschido, Hosseinblue, Ibrahim khashrowdi, Jeeputer, Macofe, Matma Rex, Mjbmr, Rachitrali, Sultanselim baloch, شاه زمان پټان
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/ccp.json
+BivutiChakma, Joychangma, Sarojchakma
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/ccp.json
+BivutiChakma
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/chr.json
+AmazingJus, Etse (on chr.wikipedia.org), Gmaxwell (on chr.wikipedia.org), Malafaya, Maximillion Pegasus, R12ntech, Srtxg (on chr.wikipedia.org)
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/cu.json
+Bugoslav, DannyS712, Krinkle, Matěj Suchánek, NR Deblocked, Omnipaedista, Oujon, Qamen, Spider 001757, Svetko, Vlad5250, Vvs-dm, Wolliger Mensch, Илья Драконов, Некто участник, ОйЛ, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/dua.json
+EbelleMarcel, NdumbèNdumbè, Olivier Moukodi, Serieminou
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/frr.json
+DannyS712, Fitoschido, Geitost, Inkowik, Maartenvdbent, Macofe, Matma Rex, Merlissimo, Murma174, Nemo bis, Purodha, Pyt, Scratcheur-2020Send, Tacsipacsi, Vlad5250, 아라
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/frr.json
+ChrisPtDe, Murma174
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/jbo.json
+(vinny), Gleki, Homo logos, Inego (on jbo.wikipedia.org), Irati, KATMAKROFAN, KSFT, Keyacom, Malafaya, Mankunaku, OldakQuill, Olwe519, PierreAbbat, Robin Townsend, Xbony2, គីមស៊្រុន
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/kaa.json
+Ajiniyaz Nurniyazov, AlefZet, Atabek, Bekan88, CoderSI, DannyS712, Emperyan, Fitoschido, Inabat Allanova, Janabaevazizbek, Jiemurat, Kaganer, Macofe, Nurlan, Reedy, Sanderpel713, Urhixidur, Vlad5250, 아라
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/kaa.json
+Ajiniyaz Nurniyazov, Janabaevazizbek
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/kaj.json
+Jjnzamah, Kambai Akau, Kuzayet
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/kcg.json
+Friday musa, Kambai Akau
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/kcg.json
+Kambai Akau
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/lkt.json
+AmazingJus, Peter57770, R12ntech, Tuwewanzi
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/lld.json
+Asenoner, Fierodelveneto, JuaFlick, Nintendofan885, S4b1nuz E.656, Starladin
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/lrc.json
+BaRaN6161 TURK, Beyronvan, Bonevarluri, DannyS712, Fitoschido, Lakzon, Lorestani, Macofe, Matma Rex, Mjbmr, Mogoeilor, Nemo bis, SaldırganSincap, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/mdf.json
+Ajeje Brazorf, DannyS712, Elenrm, Fitoschido, Jarmanj Turtash, Kaganer, Kareyac, Khazar II, Kranch, Macofe, Matma Rex, Numulunj pilgae, Reedy, SaldırganSincap, Vlad5250, Валгриш, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/myv.json
+Amdf, Botuzhaleny-sodamo, DannyS712, Denö, Erzianj jurnalist, Kaganer, MF-Warburg, Macofe, Matma Rex, Rueter, Spacebirdy, Sura, Tupikovs, Urhixidur, Vlad5250, Бочканова Надежда Владимировна, Игорь Бродский, Сантяй, 아라
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/myv.json
+Rueter
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/mzn.json
+Ali1986, Alirezaaa, DannyS712, Ebrahim, Ebraminio, Firuz, Macofe, Matma Rex, Max34, Mehdi, Mjbmr, Parthava (on mzn.wikipedia.org), Spacebirdy, فیروز, محک, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/nqo.json
+Aboubacar.banamoridou.toure, BaRaN6161 TURK, Babamamadidiane, Babamamadidianee, Fitoschido, Lancine.kounfantoh.fofana, Lanciné.kounfantoh.fofana, Matma Rex, Nafadji Mory Diané, Youssoufkadialy, ߛߊ߲߬ߛߊ߲߬ߘߐ߬ ߊߡߙߊ߫
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/nqo.json
+Lancine.kounfantoh.fofana
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/nv.json
+Reedy, Seb az86556, Stephanecbisson, לערי ריינהארט
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/nyn.json
+B722N, Kakonjo, Micheal Kaluba, Owobusingye, Ssemmanda will
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/prg.json
+DannyS712, Fitoschido, Iketsi, Kaganer, Kxeo, Macofe, Matma Rex, Nertiks, Nērtiks Jōrgesuns, Peteris, Reedy, Tīgelika, Vlad5250, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/rif.json
+Agzennay, AjellidnArif, Amara-Amaziɣ, Aryaz, Dalinanir, Jose77, Mmistmurt, MoubarikBelkasim, Syphax Amaynu, Urhixidur, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/sdh.json
+Ashkan P., Calak, DannyS712, Kurdbuddha, Mjbmr, NR Deblocked, Paraw2, TerranBoy, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/ses.json
+1233qwer1234qwer4, BaRaN6161 TURK, DannyS712, Fitoschido, Macofe, Matma Rex, SaldırganSincap, Songhay, Vlad5250
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/shi.json
+AguzulH, Amara-Amaziɣ, Ayour2002, BaRaN6161 TURK, Brahim-essaidi, Dalinanir, DannyS712, Ebe123, Lhoussine AIT TAYFST, Mhab Zdan1, SaldırganSincap, Zanatos, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/sma.json
+Andrijko Z., Bïerne, DannyS712, Inaths, Keu, M.M.S., SkPäiviö, TMg, Tok Pisin, Trondtr, Urhixidur, Yupik, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/smn.json
+Mlolthuis, Muotâ, Seipinne, Trondtr, Yupik
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/smn.json
+Seipinne, Yupik
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/sms.json
+Miilehti, Tynnoel, Yupik
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/sms.json
+Yupik
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/tig.json
+Bbeshir, Hdad Tigre, IdrisSeid, Kassala, Mensur shekadin, Mr. Lechkar, Osman Omera, Shekdin mensur, TMg
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/tig.json
+Bbeshir, Osman Omera
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/trv.json
+Akamycoco, Iyuqciyang, Shidailun73
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/tzm.json
+Brahim-essaidi, Caden000, Hakim1bal, Moha, Mohamed Belarhzali, Tifinaghes, ⵕⴰⵊⵉ
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/vmw.json
+Gildo Máquina, Gito da Ana, Jacinto Jeque, Ofa1975, Tomas Armando Moz
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/vo.json
+DannyS712, Fitoschido, Geitost, IJzeren Jan, Iketsi, Kaganer, Kizule, Macofe, Malafaya, Matma Rex, Morozof, Nintendofan885, Rachmat.Wahidi, Reedy, Robin van der Vliet, SaldırganSincap, Smeira, Vlad5250, לערי ריינהארט, 아라
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/wal.json
+Ella Lachow, Malaalaa
+
+https://raw.githubusercontent.com/wikimedia/oojs-ui/master/i18n/wal.json
+Ella Lachow, Malaalaa
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/yrl.json
+Cristianwcorreaa, Duke of Wikipädia, Karapananguasú Kururú Teremembé, Languaeditor, Luk3, Maracajá Teremembé, Vonil55
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/za.json
+A Retired User, Biŋhai, GolyatGeri, Hakka, Midleading, OverflowCat, 唐吉訶德的侍從
+
+https://raw.githubusercontent.com/wikimedia/mediawiki/master/languages/i18n/zgh.json
+AguzulH, Aksel Tinfat, Amara-Amaziɣ, Aslmad mohamed belarhzali, Brahim-essaidi, Daoudsfouli, Gagnabil, Hakim1bal, Lhoussine AIT TAYFST, Mdb897, Ya2sine, YesIn, ⵕⴰⵊⵉ
+
+Selected dictionary terms from the Norwegian Bokmål–Lule Sámi dictionary, GiellaLT contributors, CC BY 4.0. https://github.com/giellalt/dict-nob-smj · https://creativecommons.org/licenses/by/4.0/
+
+Additional disambiguated terms from PanLex, CC0, via https://huggingface.co/datasets/cointegrated/panlex-meanings
+
+Selected interface translations were drafted with the University of Tartu translation service and reviewed against back-translations. https://neurotolge.ee/
+
+Hanifi Rohingya dictionary terms from RohingyaLanguage.org's multilingual lexical dataset. https://huggingface.co/datasets/rohingyalanguage/rohingya-hanifi-rohingyalish-english
+RohingyaLanguage.org dictionary license: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Entries selected for button labels.

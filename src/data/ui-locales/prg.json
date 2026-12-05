@@ -1,0 +1,28 @@
+{
+ "Додати": "Preidāis",
+ "Видалити": "Āupausinais",
+ "$languages": {
+  "ar": "arābiskan",
+  "da": "dāniskan",
+  "de": "miksiskan",
+  "en": "ēngliskan",
+  "es": "špāniskan",
+  "et": "èstiskan",
+  "fi": "sōmiskan",
+  "fr": "prancōziskan",
+  "it": "wālkiskan",
+  "ja": "japāniskan",
+  "lt": "laītawiskan",
+  "lv": "lattawiskan",
+  "nl": "ullandiskan",
+  "pl": "pōliskan",
+  "prg": "prūsiskan",
+  "pt": "pōrtugaliskan",
+  "pt-pt": "eurōpiskan pōrtugaliskan",
+  "ru": "maskōwitiskan",
+  "sv": "šwēdiskan",
+  "tr": "turkiskan",
+  "zh-hans": "prastintan kīniskan",
+  "zh-hant": "tradiciōnalin kīniskan"
+ }
+}

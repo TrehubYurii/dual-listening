@@ -1,0 +1,17 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Мовні пріоритети · Bilingual Listening</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark}body{max-width:850px;margin:40px auto;padding:0 20px}header{font-size:clamp(19px,2vw,24px);color:#24854e;font-weight:700}h1{font-size:26px;margin:6px 0}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:20px}section{border:1px solid #8888;border-radius:12px;padding:16px}h2{margin:0 0 10px;font-size:19px}ol{padding:0;list-style:none}li{display:flex;align-items:center;gap:4px;border-bottom:1px solid #8884;padding:5px 0;cursor:grab}li span{flex:1}button,input,select{font:inherit;padding:4px}form{display:flex;gap:5px}input[list]{min-width:0;width:100%}label{display:block;margin:10px 0}#message{min-height:1.5em}nav{margin:4px 0}
+@media (pointer:coarse){li{padding:8px 0}li button{min-width:40px;min-height:40px}button,input,select{min-height:40px}form button{min-width:64px}}
+@media (max-width:480px){body{margin:16px auto;padding:0 12px}}
+button{user-select:none;-webkit-user-select:none}.profile-selectors{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:0 10px}.profile-selectors label{grid-column:1/-1;margin:10px 0 4px}.profile-selectors svg{width:18px;height:18px}.profile-selectors select{width:100%;min-width:0}.profile-selectors #localeProfile{grid-column:1;margin-top:6px}.profile-selectors #localeProfile[hidden]{display:none}
+.profile-selectors option[value="auto"],.profile-selectors select.auto{color:#1f7a45;font-weight:700}.profile-selectors select.auto option:not([value="auto"]){color:CanvasText;font-weight:400}@media (prefers-color-scheme:dark){.profile-selectors option[value="auto"],.profile-selectors select.auto{color:#5fd08f}}
+</style>
+<div id="settings"><header>Bilingual Listening</header><nav><a id="help" href="help.html">Інструкція</a></nav><p id="description"></p><h1>Мовні пріоритети</h1>
+<p>У режимі Ed перша доступна мова у списку має найвищий пріоритет. Перетягуйте мови або змінюйте порядок стрілками.</p>
+<label><input type="checkbox" id="panelEnabled" disabled> Відкривати панель розгорнутою</label>
+<label><input type="checkbox" id="autoStereo" disabled> Автоматично вмикати стерео</label>
+<label><input type="checkbox" id="ukrainianSubtitles" disabled> Українські субтитри у другому рядку за замовчуванням</label>
+<div class="profile-selectors"><label for="languageProfile">Задати мовний профіль</label><select id="languageProfile" disabled><option value="auto">Auto</option></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg><select id="quickProfile" disabled></select><select id="localeProfile" disabled hidden></select></div>
+<p id="profile"></p><main></main><datalist id="languages"></datalist><p id="message" role="status"></p>
+<footer><h2>Авторство</h2><p>Claude &amp; ChatGPT &amp; Yurii Trehub</p></footer></div>
+<script src="../shared/language-names.js"></script><script src="../shared/preferences.js"></script><script src="../shared/profile-settings.js"></script><script src="options.js"></script></html>

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+src/vendor/** linguist-vendored
+src/data/** linguist-generated
+src/shared/language-names.js linguist-generated
+src/content/track-labels.js linguist-generated

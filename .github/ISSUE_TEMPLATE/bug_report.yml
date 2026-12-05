@@ -1,0 +1,42 @@
+name: Bug report / Помилка
+description: Something does not work as expected. / Щось працює не так.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Extension version / Версія розширення
+      description: From chrome://extensions or about:addons
+      placeholder: 3.8.48
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS / Браузер і ОС
+      placeholder: Chrome 131 on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: video
+    attributes:
+      label: YouTube video link / Посилання на відео
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Кроки
+      placeholder: |
+        1. Open …
+        2. Click …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result / Очікуваний і фактичний результат
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors or screenshots / Помилки з консолі чи знімки екрана

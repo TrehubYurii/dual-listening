@@ -1,0 +1,27 @@
+{
+ "Додати": "Arni",
+ "Видалити": "Kkes",
+ "$languages": {
+  "ar": "taɛrabt",
+  "bn": "tabanɣaliyt",
+  "cs": "ttcik",
+  "de": "talimant",
+  "en": "taglinzit",
+  "es": "taseppanyut",
+  "fr": "tafransist",
+  "hi": "tahindawiyt",
+  "it": "tatayalt",
+  "ja": "tajappuniyt",
+  "ko": "takuriyt",
+  "nl": "tahulandiyt",
+  "pl": "tapulandiyt",
+  "pt": "tapurtuɣaliyt",
+  "pt-pt": "tapurtuɣaliyt (uruppa)",
+  "ru": "tarusiyt",
+  "th": "taṭayit",
+  "tr": "taṭurkiyt",
+  "zh-hans": "tatcinwiyt tsampla",
+  "zh-hant": "tatcinwiyt taqdint"
+ },
+ "Окремі аудіодоріжки YouTube для лівого й правого каналів.": "Ibriden n imesli n YouTube yemgaraden i ikanalen n uzelmaḍ d uffus."
+}

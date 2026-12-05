@@ -1,0 +1,31 @@
+{
+  "name": "dual-listening",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser extension: two audio sources at once, one per ear. Two local audio/video files with full mixing controls, or two YouTube audio tracks with bilingual subtitles and MP3 + SRT export.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "eslint .",
+    "lint:firefox": "npm run build && web-ext lint --source-dir dist/firefox --self-hosted",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:e2e": "npm run build && node --test --test-concurrency=1 \"tests/e2e/chrome-*.test.mjs\"",
+    "test:e2e:firefox": "npm run build && node --test --test-concurrency=1 tests/e2e/firefox.test.mjs",
+    "screenshots": "npm run build && node scripts/screenshots.mjs en && node scripts/screenshots.mjs uk",
+    "coverage": "npm run build && c8 --check-coverage --lines 75 --functions 75 --branches 60 --all --src src --include 'src/**/*.js' --exclude 'src/vendor/**' --exclude 'src/content/track-labels.js' --exclude 'src/shared/language-names.js' --reporter=text-summary --reporter=text --reporter=lcov node --test --test-concurrency=1 \"tests/unit/*.test.mjs\" \"tests/e2e/chrome-*.test.mjs\"",
+    "android": "npm run build && web-ext run -t firefox-android --source-dir dist/firefox"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "c8": "^12.0.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "playwright": "^1.63.0",
+    "selenium-webdriver": "^4.54.0",
+    "web-ext": "^10.9.0"
+  }
+}

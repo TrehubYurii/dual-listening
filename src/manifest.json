@@ -1,0 +1,74 @@
+{
+  "manifest_version": 3,
+  "name": "Dual Listening",
+  "version": "1.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxkW7A6TrbTLLAt3gbvWwuK2e4Lx6VYAYihUGXQV8Xg4sVSTmq/lwTYmWTUkZPXrxC22fZlDzd7h/h4KRlRwp/G6cZz/g2l6JTcU99EG/yg7b3qneFtjirOdmnwm+8QPEB7zponz66APQ+VVzfl8yI4KBelEJ9MOu/vUrItgntVK/i9PUudm1acxXWfBDenNQcBPQ8okHHfeeEdxf4pAnU/oHAeGk3pf0TgHwMwHU04313yJTlC2d4VausWMKW93IwegFyLdMaSTcS+YycDtsCtTuGYvqjkoiSgucD1LW6TStzFTuuBFh1aHJ9yIV1I6Br5WL2la1cLCIuGVnLOiw/wIDAQAB",
+  "description": "__MSG_description__",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "minimum_chrome_version": "116",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "shared/language-names.js",
+        "shared/preferences.js",
+        "content/track-labels.js",
+        "vendor/lamejs/lame.js",
+        "content/mp3-export.js",
+        "content/stereo.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "shared/profile-settings.js",
+        "content/bridge.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "content/tap-worklet.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ]
+    }
+  ],
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "__MSG_optionsTitle__",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background/worker.js"
+  },
+  "author": "Claude & ChatGPT & Yurii Trehub",
+  "default_locale": "en",
+  "homepage_url": "https://github.com/TrehubYurii/dual-listening"
+}

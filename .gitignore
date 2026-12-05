@@ -1,0 +1,13 @@
+# Signing keys and packed builds: never commit
+*.pem
+*.crx
+*.zip
+# Local tooling
+node_modules/
+.DS_Store
+Thumbs.db
+*.swp
+# Build output
+dist/
+test-results/
+coverage/

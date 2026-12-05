@@ -1,0 +1,45 @@
+name: Release
+
+# Publishing a release on GitHub builds the extension and attaches the zips to it.
+# With the AMO_JWT_ISSUER and AMO_JWT_SECRET secrets set, it also attaches a Firefox
+# add-on (.xpi) signed by Mozilla as unlisted, installable on Firefox for Android.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    env:
+      AMO_JWT_ISSUER: ${{ secrets.AMO_JWT_ISSUER }}
+      AMO_JWT_SECRET: ${{ secrets.AMO_JWT_SECRET }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Check that the tag matches the manifest version
+        run: |
+          version=$(node -p "require('./src/manifest.json').version")
+          test "${GITHUB_REF_NAME#v}" = "$version" || { echo "Tag $GITHUB_REF_NAME does not match manifest version $version"; exit 1; }
+      - run: npm run build
+      - run: gh release upload "$GITHUB_REF_NAME" dist/*.zip --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
+      # Mozilla can take from minutes to over an hour to sign; wait up to 90 minutes.
+      - name: Sign the Firefox add-on (unlisted) on addons.mozilla.org
+        if: env.AMO_JWT_ISSUER != '' && env.AMO_JWT_SECRET != ''
+        run: |
+          npx web-ext sign --channel=unlisted --source-dir dist/firefox --artifacts-dir signed --approval-timeout=5400000 \
+            --api-key="$AMO_JWT_ISSUER" --api-secret="$AMO_JWT_SECRET"
+          version=$(node -p "require('./src/manifest.json').version")
+          mv signed/*.xpi "signed/dual-listening-$version.xpi"
+          gh release upload "$GITHUB_REF_NAME" signed/*.xpi --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
