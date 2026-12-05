@@ -29,7 +29,7 @@ jobs:
       - run: npm run build
       - name: Validate the Firefox build (addons.mozilla.org linter)
         run: npx web-ext lint --source-dir dist/firefox
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: extension-zips
           path: dist/*.zip
@@ -48,7 +48,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - name: Unit and Chromium end-to-end tests with coverage (fails below the thresholds)
         run: npm run coverage
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: coverage
