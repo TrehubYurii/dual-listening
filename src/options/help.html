@@ -1,16 +1,17 @@
-<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>User guide / Інструкція · Bilingual Listening</title>
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>User guide / Інструкція · Dual Listening</title>
 <style>
 :root{font:16px/1.55 system-ui,sans-serif;color-scheme:light dark}body{max-width:1500px;margin:40px auto;padding:0 20px}header{font-size:clamp(19px,2vw,24px);color:#24854e;font-weight:700}h1{font-size:26px;margin:6px 0 16px}h2{font-size:20px;margin:28px 0 8px}h3{font-size:17px;margin:18px 0 6px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #8886;padding:6px 8px;text-align:left;vertical-align:top}th{background:#8881}code{background:#8882;padding:0 4px;border-radius:4px}nav a{margin-right:12px}li{margin:3px 0}
 @media (prefers-color-scheme:dark){header{color:#5fd08f}}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;border-top:1px solid #8884;padding-top:4px}.pair>div{min-width:0}@media (max-width:900px){.pair{grid-template-columns:1fr}.pair>div[lang=uk]{border-top:1px dashed #8884;margin-top:12px}}
 </style>
-<header>Bilingual Listening</header>
+<header>Dual Listening · Подвійне прослуховування</header>
 <h1>User guide / Інструкція користувача</h1>
-<nav><a href="options.html">← Settings / Налаштування</a></nav>
+<nav><a href="../player/player.html">Two files / Два файли</a> <a href="options.html">Bilingual YouTube settings / Налаштування двомовного YouTube</a> <a href="#files">↓ Two-file mode / Режим двох файлів</a></nav>
 
 <section class="pair"><div lang="en">
 <h2>What the extension does</h2>
-<p>Bilingual Listening plays two audio tracks of the same YouTube video at once: one in the left earphone, the other in the right. For example, English on the left and Ukrainian on the right.</p>
+<p>Dual Listening plays two sound sources at once, one per ear. It has two modes: <b>Two files</b> (any two audio or video files, see <a href="#files">below</a>) and <b>Bilingual YouTube</b> (the former Bilingual Listening extension).</p>
+<p>Bilingual YouTube plays two audio tracks of the same YouTube video at once: one in the left earphone, the other in the right. For example, English on the left and Ukrainian on the right.</p>
 <ul>
 <li>A language for each channel and a separate volume for each channel.</li>
 <li>Bilingual subtitles: two lines under the video.</li>
@@ -20,7 +21,8 @@
 <p>Works in desktop Google Chrome 116 or newer and Firefox 149 or newer on Windows, macOS and Linux, and in Firefox for Android 149 or newer. Sound is processed locally in the browser; nothing else needs to be installed.</p>
 </div><div lang="uk">
 <h2>Що вміє розширення</h2>
-<p>Bilingual Listening грає дві аудіодоріжки одного відео YouTube одночасно: одну в лівому навушнику, другу в правому. Наприклад, англійську ліворуч і українську праворуч.</p>
+<p>Подвійне прослуховування грає два джерела звуку одночасно, кожне у своєму вусі. Є два режими: <b>Два файли</b> (будь-які два аудіо- чи відеофайли, див. <a href="#files">нижче</a>) і <b>Двомовний YouTube</b> (колишнє розширення «Двомовне прослуховування»).</p>
+<p>Двомовний YouTube грає дві аудіодоріжки одного відео YouTube одночасно: одну в лівому навушнику, другу в правому. Наприклад, англійську ліворуч і українську праворуч.</p>
 <ul>
 <li>Вибір мови для кожного каналу та окрема гучність каналів.</li>
 <li>Двомовні субтитри: два рядки під відео.</li>
@@ -28,6 +30,61 @@
 <li>Мовні профілі з власними списками пріоритетних мов.</li>
 </ul>
 <p>Працює в настільних Google Chrome 116 і Firefox 149 або новіших у Windows, macOS і Linux, а також у Firefox для Android 149 або новішому. Звук обробляється локально в браузері, нічого додатково встановлювати не треба.</p>
+</div></section>
+<section class="pair" id="files"><div lang="en">
+<h2>Two files</h2>
+<p>Click the extension icon on the toolbar (on Android: menu ⋮ → <b>Extensions</b> → Dual Listening). A player page opens.</p>
+<ol>
+<li>Choose a file for <b>Source A</b> and <b>Source B</b> (button, drag and drop, or a direct link to an audio/video file). Two files dropped on the page at once go to A and B. MP3, M4A/AAC, OGG/Opus, WAV, FLAC, WebM, MP4 and whatever else the browser can play.</li>
+<li>Press ▶. Both files play on one clock; by default A is in the left ear and B in the right.</li>
+</ol>
+<h3>For each source</h3>
+<ul>
+<li><b>Volume</b> 0–200 %, <b>Mute</b>, <b>Solo</b> (only the soloed source is heard).</li>
+<li><b>Position</b>: from fully left (Л/L) through the centre (Ц/C) to fully right (П/R), with equal-power panning. Buttons L, C, R jump to the ends and the centre.</li>
+<li><b>Keep the file’s stereo</b>: without it the file is mixed down to mono first; with it, its own left and right stay, and Position works as a balance.</li>
+<li><b>Offset</b>: how many seconds the source waits before it starts; a negative value skips its beginning. Type <code>1:05.5</code> or <code>-2.5</code>, or use −1/−0.1/+0.1/+1 to line up two recordings by ear.</li>
+<li><b>Own speed</b> 0.5–2×, for recordings made at a slightly different speed.</li>
+<li><b>Show video</b> for video files, and a level meter.</li>
+</ul>
+<h3>Mixer and playback</h3>
+<ul>
+<li>Master volume, balance, speed 0.25–4× (keeping the voice pitch or not), <b>Swap channels</b>, <b>Mono</b> (everything in both ears).</li>
+<li>Presets: A left/B right, softly split, both in both ears, A main with B quiet, B main with A quiet.</li>
+<li>Seek bar, ±5 s and ±30 s, loop, <b>A–B loop</b> (set Point A and Point B).</li>
+<li>Video layout: side by side, stacked, A only, B only, hidden; full screen.</li>
+<li><b>Sync tolerance</b>: small drifts between the files are corrected by a tiny speed change, larger ones by a jump.</li>
+<li><b>Save stereo MP3</b>: the whole mix or only A–B, with the current settings, into the Downloads folder.</li>
+<li>Keys: Space play/pause, ←/→ 5 s, Shift+←/→ 30 s, [ ] speed, S swap, M mono, 1/2 solo, A/B/C loop points.</li>
+</ul>
+<p>Settings are remembered; files are not (choose them again next time). Links to other sites work only if the server allows access (CORS); a downloaded file always works.</p>
+</div><div lang="uk">
+<h2>Два файли</h2>
+<p>Натисніть значок розширення на панелі браузера (на Android: меню ⋮ → <b>Розширення</b> → Dual Listening). Відкриється сторінка програвача.</p>
+<ol>
+<li>Виберіть файл для <b>Джерела A</b> і <b>Джерела B</b> (кнопкою, перетягуванням або прямим посиланням на аудіо/відео). Два файли, кинуті на сторінку разом, стають A і B. MP3, M4A/AAC, OGG/Opus, WAV, FLAC, WebM, MP4 і все інше, що вміє браузер.</li>
+<li>Натисніть ▶. Обидва файли грають за одним годинником; спочатку A звучить у лівому вусі, B — у правому.</li>
+</ol>
+<h3>Для кожного джерела</h3>
+<ul>
+<li><b>Гучність</b> 0–200 %, <b>Без звуку</b>, <b>Соло</b> (чути лише джерело із соло).</li>
+<li><b>Положення</b>: від повністю ліворуч (Л) через центр (Ц) до повністю праворуч (П), з рівнопотужним панорамуванням. Кнопки Л, Ц, П ставлять крайні положення і центр.</li>
+<li><b>Зберегти стерео файлу</b>: без цього файл спершу зводиться в моно; з цим його власні лівий і правий канали лишаються, а Положення працює як баланс.</li>
+<li><b>Зсув</b>: скільки секунд джерело чекає перед початком; від’ємне значення пропускає його початок. Введіть <code>1:05.5</code> або <code>-2.5</code> чи підганяйте кнопками −1/−0.1/+0.1/+1, щоб зсинхронізувати два записи на слух.</li>
+<li><b>Власна швидкість</b> 0,5–2×, для записів, зроблених з трохи іншою швидкістю.</li>
+<li><b>Показувати відео</b> для відеофайлів, а також індикатор рівня.</li>
+</ul>
+<h3>Мікшер і відтворення</h3>
+<ul>
+<li>Загальна гучність, баланс, швидкість 0,25–4× (зі збереженням висоти голосу чи без), <b>Поміняти канали місцями</b>, <b>Моно</b> (усе в обох вухах).</li>
+<li>Готові варіанти: A ліворуч/B праворуч, м’яко розділені, обидва в обох вухах, A головне з тихим B, B головне з тихим A.</li>
+<li>Повзунок позиції, ±5 с і ±30 с, повтор, <b>повтор A–B</b> (поставте Точку A і Точку B).</li>
+<li>Розташування відео: поруч, одне під одним, лише A, лише B, сховати; на весь екран.</li>
+<li><b>Допуск синхронізації</b>: невелике розходження файлів виправляється ледь помітною зміною швидкості, більше — стрибком.</li>
+<li><b>Зберегти стерео-MP3</b>: увесь мікс або лише A–B, з поточними налаштуваннями, у папку «Завантаження».</li>
+<li>Клавіші: Пробіл — пуск/пауза, ←/→ — 5 с, Shift+←/→ — 30 с, [ ] — швидкість, S — поміняти канали, M — моно, 1/2 — соло, A/B/C — точки повтору.</li>
+</ul>
+<p>Налаштування запам’ятовуються, файли — ні (наступного разу виберіть їх знову). Посилання на інші сайти працюють, лише якщо сервер дозволяє доступ (CORS); завантажений файл працює завжди.</p>
 </div></section>
 <section class="pair"><div lang="en">
 <h2>Installing and updating</h2>
@@ -47,7 +104,7 @@
 </ol>
 <p>Settings are kept between versions because the extension ID does not change. Do not delete the extension folder while the extension is installed: Chrome loads it from that folder.</p>
 <p><b>Firefox:</b> install <code>dual-listening-X-firefox.zip</code> from addons.mozilla.org when it is published there. To try it before that, open <code>about:debugging#/runtime/this-firefox</code>, click <b>Load Temporary Add-on</b> and select the zip; such an add-on is removed when Firefox closes. In Firefox, MP3 and SRT files are saved to the Downloads folder.</p>
-<p><b>Android:</b> Chrome for Android does not run extensions. Install Firefox for Android 149 or newer and add the extension from addons.mozilla.org (menu ⋮ → <b>Extensions</b>) or from a signed <code>.xpi</code> file (<b>Settings → About Firefox</b>, tap the logo 5 times, then <b>Install extension from file</b>). Open videos on <code>m.youtube.com</code> in Firefox, not in the YouTube app. The panel appears under the player; settings are in menu ⋮ → <b>Extensions</b> → Bilingual Listening → <b>Settings</b>. MP3 and SRT files are saved to Downloads.</p>
+<p><b>Android:</b> Chrome for Android does not run extensions. Install Firefox for Android 149 or newer and add the extension from addons.mozilla.org (menu ⋮ → <b>Extensions</b>) or from a signed <code>.xpi</code> file (<b>Settings → About Firefox</b>, tap the logo 5 times, then <b>Install extension from file</b>). Open videos on <code>m.youtube.com</code> in Firefox, not in the YouTube app. The panel appears under the player; settings are in menu ⋮ → <b>Extensions</b> → Dual Listening → <b>Settings</b>. MP3 and SRT files are saved to Downloads.</p>
 </div><div lang="uk">
 <h2>Встановлення та оновлення</h2>
 <p>Розширення ставиться з архіву zip як розпаковане.</p>
@@ -66,7 +123,7 @@
 </ol>
 <p>Налаштування зберігаються між версіями, бо ідентифікатор розширення не змінюється. Не видаляйте папку розширення, поки воно встановлене: Chrome завантажує його саме з неї.</p>
 <p><b>Firefox:</b> встановіть <code>dual-listening-X-firefox.zip</code> з addons.mozilla.org, коли розширення там з’явиться. Щоб спробувати раніше, відкрийте <code>about:debugging#/runtime/this-firefox</code>, натисніть <b>Тимчасово завантажити додаток</b> і виберіть zip; такий додаток зникне після закриття Firefox. У Firefox файли MP3 і SRT зберігаються в папку «Завантаження».</p>
-<p><b>Android:</b> Chrome для Android не підтримує розширень. Встановіть Firefox для Android 149 або новіший і додайте розширення з addons.mozilla.org (меню ⋮ → <b>Розширення</b>) або з підписаного файлу <code>.xpi</code> (<b>Налаштування → Про Firefox</b>, 5 разів торкнутися логотипа, потім <b>Встановити розширення з файлу</b>). Відкривайте відео на сайті <code>m.youtube.com</code> у Firefox, а не в застосунку YouTube. Панель з’являється під програвачем; налаштування — меню ⋮ → <b>Розширення</b> → Bilingual Listening → <b>Налаштування</b>. Файли MP3 і SRT зберігаються в «Завантаження».</p>
+<p><b>Android:</b> Chrome для Android не підтримує розширень. Встановіть Firefox для Android 149 або новіший і додайте розширення з addons.mozilla.org (меню ⋮ → <b>Розширення</b>) або з підписаного файлу <code>.xpi</code> (<b>Налаштування → Про Firefox</b>, 5 разів торкнутися логотипа, потім <b>Встановити розширення з файлу</b>). Відкривайте відео на сайті <code>m.youtube.com</code> у Firefox, а не в застосунку YouTube. Панель з’являється під програвачем; налаштування — меню ⋮ → <b>Розширення</b> → Dual Listening → <b>Налаштування</b>. Файли MP3 і SRT зберігаються в «Завантаження».</p>
 </div></section>
 <section class="pair"><div lang="en">
 <h2>The panel on YouTube</h2>
@@ -124,7 +181,7 @@
 </div></section>
 <section class="pair"><div lang="en">
 <h2>Settings page</h2>
-<p>Open the settings with the Bilingual Listening icon on the Chrome toolbar or via <b>Details → Extension options</b> on the extension card in <code>chrome://extensions</code>. Changes are saved automatically.</p>
+<p>The Dual Listening icon on the toolbar opens the two-file player; its <b>Bilingual YouTube</b> link opens these settings. They also open via <b>Details → Extension options</b> on the extension card in <code>chrome://extensions</code>. Changes are saved automatically.</p>
 <h3>General switches</h3>
 <ul>
 <li><b>Open the panel expanded</b>: the panel under the video is open right away.</li>
@@ -147,7 +204,7 @@
 <p>Each channel has a priority list. Add languages by name or code with the <b>Add</b> button, reorder them by dragging or with the arrows, remove them with the cross. If <b>Ed by default</b> is checked, each video uses the first language from the list that the video has. If nothing matches, normal mode applies.</p>
 </div><div lang="uk">
 <h2>Сторінка налаштувань</h2>
-<p>Налаштування відкриваються значком Bilingual Listening на панелі Chrome або кнопкою <b>Параметри</b> на картці розширення в <code>chrome://extensions</code>. Зміни зберігаються автоматично.</p>
+<p>Значок Подвійного прослуховування на панелі браузера відкриває програвач двох файлів; посилання <b>Двомовний YouTube</b> в ньому відкриває ці налаштування. Також вони відкриваються кнопкою <b>Параметри</b> на картці розширення в <code>chrome://extensions</code>. Зміни зберігаються автоматично.</p>
 <h3>Загальні перемикачі</h3>
 <ul>
 <li><b>Відкривати панель розгорнутою</b>: панель під відео одразу відкрита.</li>

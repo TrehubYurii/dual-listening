@@ -10,6 +10,8 @@ const extensionGlobals = {
   bilingualListeningInterface: 'readonly',
   bilingualTrackLabels: 'readonly',
   bilingualMp3Export: 'readonly',
+  dualListeningMix: 'readonly',
+  dualListeningText: 'readonly',
   lamejs: 'readonly'
 };
 

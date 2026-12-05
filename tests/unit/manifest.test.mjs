@@ -73,3 +73,19 @@ test('translated descriptions put English first unless both together exceed 132 
     else assert.ok(english.length + 3 + text.length > 132, `${locale}: "${english} / ${text}" would fit`);
   }
 });
+
+test('the two-file player page and its scripts exist', () => {
+  const html = readFileSync(SRC + 'player/player.html', 'utf8');
+  const scripts = [...html.matchAll(/<script src="([^"]+)"/g)].map(match => new URL(match[1], 'file:///x/player/').pathname.slice(3));
+  assert.deepEqual(scripts, ['vendor/lamejs/lame.js', 'shared/dual-mix.js', 'player/strings.js', 'player/player.js']);
+  for (const path of scripts) assert.ok(existsSync(SRC + path), path);
+  assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)[^>]*>/i, 'extension pages allow no inline scripts');
+});
+
+test('the author is Claude & ChatGPT & Yurii Trehub', () => {
+  assert.equal(manifest.author, 'Claude & ChatGPT & Yurii Trehub');
+  assert.equal(manifest.name, 'Dual Listening');
+  for (const page of ['options/options.html', 'player/player.html']) {
+    assert.match(readFileSync(SRC + page, 'utf8'), /Claude &amp; ChatGPT &amp; Yurii Trehub/, page);
+  }
+});

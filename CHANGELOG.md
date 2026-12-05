@@ -5,6 +5,14 @@ All notable changes to this project are documented here. The format follows
 
 ## Unreleased
 
+## 1.0.0
+- New extension Dual Listening / Подвійне прослуховування, based on Bilingual Listening 3.10.2, which becomes its "Bilingual YouTube" mode. / Нове розширення на основі «Двомовного прослуховування» 3.10.2, яке стало його режимом «Двомовний YouTube».
+- New "Two files" mode: the toolbar button opens a player for any two audio/video files or links, one per ear, on one clock: per-source volume, mute, solo, position, keep stereo, offset, own speed, video; master volume, balance, speed with pitch preservation, swap, mono, presets, loop and A–B loop, video layouts, keyboard shortcuts, drift correction, and export of the mix to stereo MP3. / Новий режим «Два файли»: кнопка розширення відкриває програвач двох довільних аудіо/відеофайлів чи посилань, кожен у своєму вусі, за одним годинником: гучність, без звуку, соло, положення, власне стерео, зсув, власна швидкість і відео для кожного джерела; загальна гучність, баланс, швидкість зі збереженням висоти, перестановка каналів, моно, готові варіанти, повтор і повтор A–B, розташування відео, клавіші, вирівнювання розходження і запис міксу в стерео-MP3.
+- Authors: Claude & ChatGPT & Yurii Trehub. New extension ID and Firefox add-on ID; remove or turn off Bilingual Listening, otherwise YouTube shows two panels. / Автори: Claude & ChatGPT & Yurii Trehub. Новий ідентифікатор розширення й додатка Firefox; вимкніть або видаліть «Двомовне прослуховування», інакше на YouTube буде дві панелі.
+
+## Bilingual Listening history / Історія «Двомовного прослуховування»
+
+
 ## 3.10.2
 - When an ad blocker blocks YouTube's own requests, the panel is not shown; instead it asks to turn the blocker off for youtube.com (with a "Check again" button). / Якщо блокувальник реклами блокує запити самого YouTube, панель не показується; натомість з'являється прохання вимкнути його для youtube.com (з кнопкою «Перевірити ще раз»).
 - Phone: the stopwatch icon in the speed row no longer covers the "−" button. / Телефон: значок секундоміра в рядку швидкості більше не налазить на кнопку «−».

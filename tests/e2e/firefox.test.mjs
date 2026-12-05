@@ -151,3 +151,54 @@ test('after an ad in the hidden player, both tracks play in sync (no Premium)', 
     assert.fail('stereo did not resume after the ad: ' + status);
   });
 });
+
+// Two generated tones as files for the two-file player, set through the file inputs.
+const LOAD_TONES = `
+  const done = arguments[arguments.length - 1];
+  const wav = (frequency, seconds) => {
+    const rate = 22050, n = rate * seconds, view = new DataView(new ArrayBuffer(44 + n * 2));
+    const text = (at, s) => [...s].forEach((c, i) => view.setUint8(at + i, c.charCodeAt(0)));
+    text(0, 'RIFF'); view.setUint32(4, 36 + n * 2, true); text(8, 'WAVEfmt '); view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true); view.setUint16(22, 1, true); view.setUint32(24, rate, true); view.setUint32(28, rate * 2, true);
+    view.setUint16(32, 2, true); view.setUint16(34, 16, true); text(36, 'data'); view.setUint32(40, n * 2, true);
+    for (let i = 0; i < n; i++) view.setInt16(44 + i * 2, Math.round(Math.sin(2 * Math.PI * frequency * i / rate) * 12000), true);
+    return view.buffer;
+  };
+  [[440, 'low.wav'], [1760, 'high.wav']].forEach(([frequency, name], i) => {
+    const input = document.querySelectorAll('.source input[type=file]')[i];
+    const transfer = new DataTransfer();
+    transfer.items.add(new File([wav(frequency, 4)], name, { type: 'audio/wav' }));
+    input.files = transfer.files;
+    input.dispatchEvent(new Event('change'));
+  });
+  const wait = () => dualListeningPlayer.sources().every(s => Number.isFinite(s.duration)) ? done(true) : setTimeout(wait, 100);
+  wait();
+`;
+
+test('the two-file player mixes A into the left ear and B into the right, and plays both', async () => {
+  await openExtensionPage(`moz-extension://${UUID}/player/player.html`);
+  await driver.wait(() => driver.executeScript('return document.body.dataset.ready === "true"'), 10000);
+  // The interface follows the browser language (Firefox in CI has only its English UI).
+  const [brand, uiLanguage] = await driver.executeScript('return [document.querySelector(".brand span").textContent, chrome.i18n.getUILanguage()]');
+  assert.equal(brand, uiLanguage.startsWith('uk') ? 'Подвійне прослуховування' : 'Dual Listening', uiLanguage);
+  assert.equal(await driver.executeAsyncScript(LOAD_TONES), true);
+  const levels = await driver.executeAsyncScript(`
+    const done = arguments[0];
+    (async () => {
+      const decoder = new OfflineAudioContext(2, 1, 44100);
+      const files = [...document.querySelectorAll('.source input[type=file]')].map(input => input.files[0]);
+      const buffers = await Promise.all(files.map(async file => decoder.decodeAudioData(await file.arrayBuffer())));
+      const rendered = await dualListeningPlayer.renderMix(buffers, 0, 2);
+      const level = (data, f) => { const k = 2 * Math.cos(2 * Math.PI * f / rendered.sampleRate); let a = 0, b = 0;
+        for (const x of data) { const c = x + k * a - b; b = a; a = c; } return Math.sqrt(a * a + b * b - k * a * b) / data.length * 2; };
+      return [0, 1].map(ch => [level(rendered.getChannelData(ch), 440), level(rendered.getChannelData(ch), 1760)]);
+    })().then(done, error => done(String(error)));`);
+  assert.ok(Array.isArray(levels), String(levels));
+  const [[leftLow, leftHigh], [rightLow, rightHigh]] = levels;
+  assert.ok(leftLow > 0.1 && leftHigh < 0.01 && rightHigh > 0.1 && rightLow < 0.01, JSON.stringify(levels));
+  await driver.executeScript('dualListeningPlayer.play()');
+  await driver.wait(() => driver.executeScript('return dualListeningPlayer.state.t > 1'), 10000);
+  const sources = await driver.executeScript('return dualListeningPlayer.sources()');
+  assert.ok(sources.every(source => !source.paused), JSON.stringify(sources));
+  await driver.executeScript('dualListeningPlayer.pause()');
+});

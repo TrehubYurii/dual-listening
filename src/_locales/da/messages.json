@@ -1,8 +1,8 @@
 {
   "description": {
-    "message": "Separate YouTube audio tracks for the left and right channels. / Separate YouTube-lydspor til venstre og højre kanal."
+    "message": "Separate YouTube-lydspor til venstre og højre kanal."
   },
   "optionsTitle": {
-    "message": "Bilingual Listening"
+    "message": "Dual Listening"
   }
 }

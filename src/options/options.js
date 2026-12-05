@@ -21,6 +21,8 @@ async function refresh() {
     }
   }
   view.querySelector('#help').textContent = ui('Інструкція');
+  view.querySelector('#modeFiles').textContent = ui('Два файли');
+  view.querySelector('#modeYoutube').textContent = ui('Bilingual Listening');
   view.querySelector('#description').textContent = ui('Окремі аудіодоріжки YouTube для лівого й правого каналів.');
   const display = languageDisplay(locale);
   const nameOf = code => paired(languageName(code, display, settings.interfacePack), languageName(code, englishNames));
@@ -265,7 +267,7 @@ async function refresh() {
   if (ticket !== revision) return;
   document.querySelector('#settings').replaceWith(view);
   document.documentElement.lang = locale;
-  document.title = ui('Мовні пріоритети') + ' · ' + ui('Bilingual Listening');
+  document.title = ui('Мовні пріоритети') + ' · ' + ui('Dual Listening');
   current = settings;
 }
 

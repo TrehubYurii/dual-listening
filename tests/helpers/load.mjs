@@ -23,7 +23,11 @@ export const plain = value => JSON.parse(JSON.stringify(value));
 // A chrome.* stub that serves extension files from src/.
 export function chromeStub({ uiLanguage = 'en', storage = {}, onMessage } = {}) {
   const listeners = [];
+  const clicks = [];
+  const created = [];
   return {
+    clicks, created,
+    tabs: { create: async properties => { created.push(properties); return { id: created.length }; } },
     runtime: {
       getURL: path => 'ext://' + path,
       onMessage: { addListener: fn => listeners.push(fn) },
@@ -33,7 +37,7 @@ export function chromeStub({ uiLanguage = 'en', storage = {}, onMessage } = {}) 
       }),
       openOptionsPage() {}
     },
-    action: { onClicked: { addListener() {} } },
+    action: { onClicked: { addListener: fn => clicks.push(fn) } },
     i18n: { getUILanguage: () => uiLanguage },
     storage: {
       local: {
