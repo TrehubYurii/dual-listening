@@ -178,7 +178,9 @@ const LOAD_TONES = `
 test('the two-file player mixes A into the left ear and B into the right, and plays both', async () => {
   await openExtensionPage(`moz-extension://${UUID}/player/player.html`);
   await driver.wait(() => driver.executeScript('return document.body.dataset.ready === "true"'), 10000);
-  assert.equal(await driver.executeScript('return document.querySelector(".brand span").textContent'), 'Подвійне прослуховування');
+  // The interface follows the browser language (Firefox in CI has only its English UI).
+  const [brand, uiLanguage] = await driver.executeScript('return [document.querySelector(".brand span").textContent, chrome.i18n.getUILanguage()]');
+  assert.equal(brand, uiLanguage.startsWith('uk') ? 'Подвійне прослуховування' : 'Dual Listening', uiLanguage);
   assert.equal(await driver.executeAsyncScript(LOAD_TONES), true);
   const levels = await driver.executeAsyncScript(`
     const done = arguments[0];
