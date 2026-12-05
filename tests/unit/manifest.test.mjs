@@ -79,7 +79,7 @@ test('the two-file player page and its scripts exist', () => {
   const scripts = [...html.matchAll(/<script src="([^"]+)"/g)].map(match => new URL(match[1], 'file:///x/player/').pathname.slice(3));
   assert.deepEqual(scripts, ['vendor/lamejs/lame.js', 'shared/dual-mix.js', 'player/strings.js', 'player/player.js']);
   for (const path of scripts) assert.ok(existsSync(SRC + path), path);
-  assert.doesNotMatch(html, /<script>/, 'extension pages allow no inline scripts');
+  assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)[^>]*>/i, 'extension pages allow no inline scripts');
 });
 
 test('the author is Claude & ChatGPT & Yurii Trehub', () => {
