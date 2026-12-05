@@ -1,8 +1,8 @@
 {
   "description": {
-    "message": "Separate YouTube audio tracks for the left and right channels. / YouTube の左右のチャンネルに別々の音声トラックを割り当てます。"
+    "message": "Two audio or video sources at once, one per ear: two local files or two YouTube audio tracks. / YouTube の左右のチャンネルに別々の音声トラックを割り当てます。"
   },
   "optionsTitle": {
-    "message": "Bilingual Listening"
+    "message": "Dual Listening"
   }
 }

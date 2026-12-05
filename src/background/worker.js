@@ -50,5 +50,6 @@ chrome.runtime.onMessage.addListener((request, sender, reply) => {
   return true;
 });
 
-chrome.action.onClicked.addListener(() => chrome.runtime.openOptionsPage());
+// The toolbar button opens the two-file player; it links to the YouTube mode settings.
+chrome.action.onClicked.addListener(() => chrome.tabs.create({ url: chrome.runtime.getURL('player/player.html') }));
 

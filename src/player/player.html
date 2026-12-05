@@ -1,0 +1,112 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dual Listening</title>
+<link rel="icon" href="../icons/icon-32.png">
+<link rel="stylesheet" href="player.css">
+<body>
+<header class="top">
+  <div class="brand"><img src="../icons/icon-32.png" alt="" width="28" height="28"><span data-t="appName">Dual Listening</span></div>
+  <nav class="modes" aria-label="Modes">
+    <a id="modeFiles" class="mode current" href="player.html" aria-current="page" data-t="modeFiles">Two files</a>
+    <a id="modeYoutube" class="mode" href="../options/options.html" data-t="modeYoutube">Bilingual YouTube</a>
+    <a id="guideLink" href="../options/help.html#files" data-t="guide">User guide</a>
+  </nav>
+</header>
+<p class="intro" data-t="intro"></p>
+
+<section id="stage" class="stage side" aria-live="off">
+  <figure class="screen" data-index="0"><video id="mediaA" playsinline preload="auto"></video><figcaption>A</figcaption></figure>
+  <figure class="screen" data-index="1"><video id="mediaB" playsinline preload="auto"></video><figcaption>B</figcaption></figure>
+</section>
+
+<section class="transport" aria-label="Transport">
+  <div class="row">
+    <button id="play" class="big" data-t-title="play" aria-label="Play">▶</button>
+    <button id="stop" data-t-title="stop" aria-label="Stop">■</button>
+    <button id="backLong" data-t="backLong">−30 s</button>
+    <button id="back" data-t="back">−5 s</button>
+    <button id="forward" data-t="forward">+5 s</button>
+    <button id="forwardLong" data-t="forwardLong">+30 s</button>
+    <span class="time"><output id="current">0:00</output> / <output id="total">0:00</output></span>
+    <span id="status" class="status" role="status"></span>
+  </div>
+  <input id="seek" type="range" min="0" max="0" step="0.01" value="0" data-t-label="seek">
+  <div class="row">
+    <label><input type="checkbox" id="loop"> <span data-t="loop">Loop</span></label>
+    <button id="markA" data-t="markA">Point A</button>
+    <button id="markB" data-t="markB">Point B</button>
+    <button id="clearAB" data-t="clearAB">Clear A–B</button>
+    <output id="abInfo" class="muted"></output>
+  </div>
+</section>
+
+<main class="grid">
+  <section class="card source" id="cardA" data-index="0"></section>
+  <section class="card source" id="cardB" data-index="1"></section>
+
+  <section class="card mixer">
+    <h2 data-t="mixer">Mixer</h2>
+    <label class="slider"><span data-t="master">Master volume</span><input id="master" type="range" min="0" max="2" step="0.01"><output id="masterOut"></output></label>
+    <label class="slider"><span data-t="balance">Balance</span><input id="balance" type="range" min="-1" max="1" step="0.01"><output id="balanceOut"></output></label>
+    <div class="slider"><span data-t="speed">Speed</span>
+      <span class="speed"><button id="slower" data-t-title="slower">−</button><select id="rate"></select><button id="faster" data-t-title="faster">+</button><button id="normalSpeed" data-t="normalSpeed">1×</button></span></div>
+    <label><input type="checkbox" id="preservePitch"> <span data-t="preservePitch">Keep voice pitch</span></label>
+    <label><input type="checkbox" id="swap"> <span data-t="swap">Swap channels</span></label>
+    <label><input type="checkbox" id="mono"> <span data-t="mono">Mono</span></label>
+    <h3 data-t="presets">Presets</h3>
+    <div class="presets">
+      <button data-preset="split" data-t="presetSplit"></button>
+      <button data-preset="soft" data-t="presetSoft"></button>
+      <button data-preset="together" data-t="presetTogether"></button>
+      <button data-preset="mainA" data-t="presetMainA"></button>
+      <button data-preset="mainB" data-t="presetMainB"></button>
+    </div>
+    <h3 data-t="output">Output</h3>
+    <div class="meters"><span>L</span><meter id="meterL" min="0" max="1" value="0"></meter><span>R</span><meter id="meterR" min="0" max="1" value="0"></meter></div>
+    <label class="slider"><span data-t="layout">Video</span><select id="layout">
+      <option value="side" data-t="layoutSide"></option><option value="stacked" data-t="layoutStacked"></option>
+      <option value="a" data-t="layoutA"></option><option value="b" data-t="layoutB"></option><option value="none" data-t="layoutNone"></option>
+    </select><button id="fullscreen" data-t="fullscreen">Full screen</button></label>
+    <label class="slider"><span data-t="tolerance">Sync tolerance</span><input id="tolerance" type="range" min="0.03" max="1" step="0.01"><output id="toleranceOut"></output></label>
+    <button id="reset" data-t="reset">Reset settings</button>
+  </section>
+
+  <section class="card export">
+    <h2 data-t="exportTitle">MP3 export</h2>
+    <p class="muted" data-t="exportHint"></p>
+    <label><input type="radio" name="exportRange" value="all"> <span data-t="exportAll">Whole recording</span></label>
+    <label><input type="radio" name="exportRange" value="ab"> <span data-t="exportAB">A–B only</span></label>
+    <p><button id="export" data-t="exportButton">Save stereo MP3</button> <progress id="exportProgress" max="1" value="0" hidden></progress></p>
+    <p id="exportStatus" role="status"></p>
+    <h3 data-t="shortcuts">Keys</h3>
+    <p class="muted" data-t="shortcutsText"></p>
+  </section>
+</main>
+<p id="message" class="message" role="alert" hidden></p>
+<footer><h2 data-t="authors">Authors</h2><p>Claude &amp; ChatGPT &amp; Yurii Trehub</p></footer>
+
+<template id="sourceTemplate">
+  <h2><span class="letter"></span> <span class="name muted"></span></h2>
+  <div class="drop">
+    <label class="file"><input type="file" accept="audio/*,video/*,.mp3,.m4a,.aac,.ogg,.oga,.opus,.wav,.flac,.webm,.mp4,.m4v,.mkv,.mov" hidden><span class="button" data-t="chooseFile">Choose a file…</span></label>
+    <span class="muted" data-t="dropHere">Drop a file here</span>
+    <form class="url"><input type="url" data-t-placeholder="orUrl"><button data-t="load">Open</button></form>
+  </div>
+  <p class="info muted"><output class="duration"></output> <button class="remove" data-t="remove" hidden>Remove</button></p>
+  <meter class="level" min="0" max="1" value="0"></meter>
+  <label class="slider"><span data-t="volume">Volume</span><input class="volume" type="range" min="0" max="2" step="0.01"><output class="volumeOut"></output></label>
+  <div class="slider"><span data-t="pan">Position</span><input class="pan" type="range" min="-1" max="1" step="0.01"><output class="panOut"></output></div>
+  <div class="row">
+    <button class="panLeft" data-t="left" data-t-title="leftLong">L</button><button class="panCenter" data-t="center" data-t-title="centerLong">C</button><button class="panRight" data-t="right" data-t-title="rightLong">R</button>
+    <label><input type="checkbox" class="muted-box"> <span data-t="mute">Mute</span></label>
+    <label><input type="checkbox" class="solo"> <span data-t="solo">Solo</span></label>
+  </div>
+  <label><input type="checkbox" class="stereo"> <span data-t="keepStereo">Keep stereo</span></label>
+  <div class="slider"><span data-t="offset" data-t-title="offsetHint">Offset</span>
+    <span class="offset"><button data-step="-1">−1</button><button data-step="-0.1">−0.1</button><input class="offsetText" size="8" data-t-title="offsetHint"><button data-step="0.1">+0.1</button><button data-step="1">+1</button></span></div>
+  <label class="slider"><span data-t="speedFactor">Own speed</span><input class="speedFactor" type="range" min="0.5" max="2" step="0.01"><output class="speedOut"></output></label>
+  <label><input type="checkbox" class="video"> <span data-t="showVideo">Show video</span></label>
+</template>
+<script src="../vendor/lamejs/lame.js"></script>
+<script src="../shared/dual-mix.js"></script>
+<script src="strings.js"></script>
+<script src="player.js"></script>
+</body></html>

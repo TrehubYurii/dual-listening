@@ -52,3 +52,11 @@ test('other messages are ignored', async () => {
   load(['background/worker.js'], { chrome, fetch: fetchStub, navigator: {}, Intl });
   assert.equal(await chrome.runtime.sendMessage({ type: 'something-else' }), undefined);
 });
+
+test('the toolbar button opens the two-file player in a new tab', async () => {
+  const chrome = chromeStub();
+  load(['background/worker.js'], { chrome, fetch: fetchStub, navigator: {}, Intl });
+  assert.equal(chrome.clicks.length, 1);
+  await chrome.clicks[0]({ id: 1 });
+  assert.deepEqual(plain(chrome.created), [{ url: 'ext://player/player.html' }]);
+});

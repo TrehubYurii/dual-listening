@@ -11,6 +11,8 @@ globalThis.bilingualListeningDefaults = Object.freeze({
 
 (() => {
 const interfaceLabels = {
+  "Dual Listening": ["Подвійне прослуховування", "Двойное прослушивание", "Dual Listening", "Doppeltes Hören", "Écoute double", "Podwójne słuchanie", "Escucha doble", "Ascolto doppio", "デュアルリスニング", "双重聆听"],
+  "Два файли": ["Два файли", "Два файла", "Two files", "Zwei Dateien", "Deux fichiers", "Dwa pliki", "Dos archivos", "Due file", "2つのファイル", "两个文件"],
   "Bilingual Listening": ["Двомовне прослуховування", "Двуязычное прослушивание", "Bilingual Listening", "Zweisprachiges Hören", "Écoute bilingue", "Słuchanie dwujęzyczne", "Escucha bilingüe", "Ascolto bilingue", "二言語リスニング", "双语听力"],
   "Увімкнути стерео": ["Увімкнути стерео", "Включить стерео", "Enable stereo", "Stereo einschalten", "Activer la stéréo", "Włącz stereo", "Activar estéreo", "Attiva stereo", "ステレオをオン", "开启立体声"],
   "Вимкнути стерео": ["Вимкнути стерео", "Выключить стерео", "Disable stereo", "Stereo ausschalten", "Désactiver la stéréo", "Wyłącz stereo", "Desactivar estéreo", "Disattiva stereo", "ステレオをオフ", "关闭立体声"],
